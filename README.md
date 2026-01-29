@@ -1,16 +1,58 @@
-# React + Vite
+# Quiz App - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive Quiz Application built with React and Vite. This app features a clean UI with smooth transitions, real-time scoring, and a responsive design.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Interactive Quiz Interface**: Clean and user-friendly design.
+- **Real-time Feedback**: visual cues for correct and incorrect answers.
+- **Score Tracking**: Tracks your score as you progress through the quiz.
+- **Responsive Design**: Works on various screen sizes.
+- **Polished UI**: Includes hover effects, shadows, and smooth transitions for a premium feel.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**: For building the user interface component.
+- **CSS**: Custom styling for a unique and polished look.
+- **Vite**: Fast build tool and development server.
 
-## Expanding the ESLint configuration
+## 📦 How to Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project on your machine:
+
+1.  **Clone the repository** (or download the files):
+    ```bash
+    git clone <repository_url>
+    ```
+
+2.  **Navigate to the project folder**:
+    ```bash
+    cd "Quiz App React"
+    ```
+
+3.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+4.  **Start the development server**:
+    ```bash
+    npm run dev
+    ```
+
+5.  **Open in Browser**:
+    Open the link shown in the terminal (usually `http://localhost:5173/`) to view the app.
+
+## 📂 Project Structure
+
+- `src/Components/Quiz`: Contains the main Quiz component logic and styling.
+- `src/assets/data.js`: Holds the quiz questions and answers.
+- `src/App.jsx`: Main entry point for the React application.
+
+## 📸 Screenshots
+
+*(You can add screenshots of your app here later!)*
+
+---
+
+*Created for learning React development.*
